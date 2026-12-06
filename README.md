@@ -1,10 +1,11 @@
 <!--
-Profile README. Published 2026-10-26, refreshed 2026-11-07.
+Profile README. Published 2026-10-26, refreshed 2026-11-07 and 2026-12-05.
 
 What updates itself: the org stars and plugin counts, every release and last-commit badge, the studio and demo
 up-checks, the contributions card, and the merged-PR and issue counts under "Upstream contributions".
-What you edit by hand: the word badges (Stable, Beta, Start here, New), the descriptions, and which projects appear.
-Remove the "New" badge from repo-pages after 2026-12-06 (30 days after its first release).
+What a weekly cloud routine proposes: the word badges (Stable, Beta, Pre-release, New), the descriptions, and which
+projects appear. It opens a "Profile refresh" pull request for review and never merges it.
+What only the maintainer decides: Start here, Experimental, and which projects stay off the list.
 The contributions card comes from a free community service that can rate-limit or go down; shields.io is the
 dependable layer. The github-readme-stats card was removed on 2026-11-07, when its public deployment was paused.
 -->
@@ -78,7 +79,7 @@ Some plugins, such as prisant-powertools, also install in Codex with `codex plug
 
 - 🧰 **[pm-skills-mcp](https://github.com/product-on-purpose/pm-skills-mcp)** ![Maintenance](https://img.shields.io/badge/-Maintenance-8b5e3c?style=flat-square) ![release](https://img.shields.io/github/v/release/product-on-purpose/pm-skills-mcp?display_name=tag&style=flat-square&label=release)<br>The PM catalog as an MCP server
 
-All 8 projects, with install commands, release notes, and a status line for each, are on the [Product on Purpose page](https://github.com/product-on-purpose).
+Every project, with install commands, release notes, and a status line for each, are on the [Product on Purpose page](https://github.com/product-on-purpose).
 
 ---
 
@@ -88,7 +89,7 @@ All 8 projects, with install commands, release notes, and a status line for each
 
 ### Agent tooling
 
-- 🔧 **[prisant-powertools](https://github.com/prisant-labs/prisant-powertools)** ![Beta](https://img.shields.io/badge/-Beta-9a6700?style=flat-square) ![Start here](https://img.shields.io/badge/-Start%20here-0969da?style=flat-square) ![release](https://img.shields.io/github/v/release/prisant-labs/prisant-powertools?display_name=tag&style=flat-square&label=release)<br>Fourteen agent skills for session continuity, decision briefs, peer review, specs, audits, release planning, and shipping
+- 🔧 **[prisant-powertools](https://github.com/prisant-labs/prisant-powertools)** ![Beta](https://img.shields.io/badge/-Beta-9a6700?style=flat-square) ![Start here](https://img.shields.io/badge/-Start%20here-0969da?style=flat-square) ![release](https://img.shields.io/github/v/release/prisant-labs/prisant-powertools?display_name=tag&style=flat-square&label=release)<br>Fifteen agent skills for session continuity, decision briefs, guides, peer review, specs, audits, release planning, shipping, and org profile pages
 
 - 📚 **[nonfiction-studio](https://github.com/prisant-labs/nonfiction-studio)** ![Beta](https://img.shields.io/badge/-Beta-9a6700?style=flat-square) ![release](https://img.shields.io/github/v/release/prisant-labs/nonfiction-studio?display_name=tag&style=flat-square&label=release)<br>A Claude Code plugin that takes a non-fiction book from intake interview to fact-checked manuscript
 
@@ -116,13 +117,11 @@ All 8 projects, with install commands, release notes, and a status line for each
 
 - 🖌️ **[starlight-visual-customizer](https://github.com/prisant-labs/starlight-visual-customizer)** ![Beta](https://img.shields.io/badge/-Beta-9a6700?style=flat-square) ![release](https://img.shields.io/github/v/release/prisant-labs/starlight-visual-customizer?display_name=tag&style=flat-square&label=release) [![studio](https://img.shields.io/website?url=https%3A%2F%2Fprojects.prisantlabs.com%2Fstarlight-visual-customizer%2Fstudio%2F&style=flat-square&label=studio)](https://projects.prisantlabs.com/starlight-visual-customizer/studio/)<br>A browser theme editor for Starlight docs sites that exports one CSS file
 
-- 📄 **[repo-pages](https://github.com/prisant-labs/repo-pages)** ![Stable](https://img.shields.io/badge/-Stable-1a7f37?style=flat-square) ![New](https://img.shields.io/badge/-New-8250df?style=flat-square) ![release](https://img.shields.io/github/v/release/prisant-labs/repo-pages?display_name=tag&style=flat-square&label=release) [![demo](https://img.shields.io/website?url=https%3A%2F%2Fprojects.prisantlabs.com%2Frepo-pages%2F&style=flat-square&label=demo)](https://projects.prisantlabs.com/repo-pages/)<br>A static website for any git repository, where every file is readable and the history is one click away
+- 📄 **[repo-pages](https://github.com/prisant-labs/repo-pages)** ![Stable](https://img.shields.io/badge/-Stable-1a7f37?style=flat-square) ![release](https://img.shields.io/github/v/release/prisant-labs/repo-pages?display_name=tag&style=flat-square&label=release) [![demo](https://img.shields.io/website?url=https%3A%2F%2Fprojects.prisantlabs.com%2Frepo-pages%2F&style=flat-square&label=demo)](https://projects.prisantlabs.com/repo-pages/)<br>A static website for any git repository, where every file is readable and the history is one click away
 
 ### 3D print models
 
 - 🔌 **[3d-cable-box-parametric-openscad](https://github.com/prisant-labs/3d-cable-box-parametric-openscad)** ![Stable](https://img.shields.io/badge/-Stable-1a7f37?style=flat-square) ![Start here](https://img.shields.io/badge/-Start%20here-0969da?style=flat-square) ![release](https://img.shields.io/github/v/release/prisant-labs/3d-cable-box-parametric-openscad?display_name=tag&style=flat-square&label=release)<br>A parametric cable box with bed slicing and snap-fit seams
-
-- 🌱 **[3d-yard-spike-parametric-openscad](https://github.com/prisant-labs/3d-yard-spike-parametric-openscad)** ![Pre-release](https://img.shields.io/badge/-Pre--release-bc4c00?style=flat-square)<br>A parametric ground spike for posts and tubing that prints without supports
 
 Every project, with install commands, release notes, and a status line for each, is on the [Prisant Labs page](https://github.com/prisant-labs).
 
@@ -136,7 +135,7 @@ Every project, with install commands, release notes, and a status line for each,
 
 - ✍️ **[markdown-for-humans](https://github.com/concretios/markdown-for-humans)** [![merged PRs](https://img.shields.io/github/issues-search/concretios/markdown-for-humans?query=is%3Apr%20author%3Ajprisant%20is%3Amerged&label=my%20merged%20PRs&color=1a7f37&style=flat-square)](https://github.com/concretios/markdown-for-humans/pulls?q=is%3Apr+author%3Ajprisant+is%3Amerged)<br>A WYSIWYG Markdown editor for VS Code. I added the editor theme override, with a setting and a toolbar toggle.
 
-- 📁 **[QuickPane](https://github.com/lso2/QuickPane)** [![issues reported](https://img.shields.io/github/issues-search/lso2/QuickPane?query=author%3Ajprisant&label=issues%20reported&color=0969da&style=flat-square)](https://github.com/lso2/QuickPane/issues?q=author%3Ajprisant)<br>A folder pane inside Windows File Explorer. I reported bugs and gaps upstream, and I keep [a fork](https://github.com/prisant-labs/windows-explorer-quickpane) that fixes them and adds unit tests and CI.
+- 📁 **[QuickPane](https://github.com/lso2/QuickPane)** [![issues reported](https://img.shields.io/github/issues-search/lso2/QuickPane?query=author%3Ajprisant&label=issues%20reported&color=0969da&style=flat-square)](https://github.com/lso2/QuickPane/issues?q=author%3Ajprisant)<br>A folder pane inside Windows File Explorer. I reported bugs and gaps upstream, and I keep [a fork](https://github.com/prisant-labs/windows-explorer-powerpane) that fixes them and adds unit tests and CI.
 
 ---
 
