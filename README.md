@@ -1,5 +1,5 @@
 <!--
-Profile README. Published 2026-10-26, refreshed 2026-11-07 and 2026-12-05.
+Profile README. Published 2026-10-26, refreshed 2026-11-07, 2026-12-05 and 2026-12-12.
 
 What updates itself: the org stars and plugin counts, every release and last-commit badge, the studio and demo
 up-checks, the contributions card, and the merged-PR and issue counts under "Upstream contributions".
@@ -122,6 +122,8 @@ Every project, with install commands, release notes, and a status line for each,
 ### 3D print models
 
 - 🔌 **[3d-cable-box-parametric-openscad](https://github.com/prisant-labs/3d-cable-box-parametric-openscad)** ![Stable](https://img.shields.io/badge/-Stable-1a7f37?style=flat-square) ![Start here](https://img.shields.io/badge/-Start%20here-0969da?style=flat-square) ![release](https://img.shields.io/github/v/release/prisant-labs/3d-cable-box-parametric-openscad?display_name=tag&style=flat-square&label=release)<br>A parametric cable box with bed slicing and snap-fit seams
+
+- 📐 **[3d-printable-models](https://github.com/prisant-labs/3d-printable-models)** ![Pre-release](https://img.shields.io/badge/-Pre--release-bc4c00?style=flat-square) ![last commit](https://img.shields.io/github/last-commit/prisant-labs/3d-printable-models?style=flat-square&label=last%20commit)<br>Parametric ground stakes and a pool skimmer basket that you size in OpenSCAD's Customizer
 
 Every project, with install commands, release notes, and a status line for each, is on the [Prisant Labs page](https://github.com/prisant-labs).
 
