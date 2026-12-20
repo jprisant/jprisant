@@ -1,5 +1,5 @@
 <!--
-Profile README. Published 2026-10-26, refreshed 2026-11-07 and 2026-12-05.
+Profile README. Published 2026-10-26, refreshed 2026-11-07, 2026-12-05 and 2026-12-19.
 
 What updates itself: the org stars and plugin counts, every release and last-commit badge, the studio and demo
 up-checks, and the contributions card.
@@ -89,7 +89,7 @@ Every project, with install commands, release notes, and a status line for each,
 
 ### Agent tooling
 
-- 🔧 **[prisant-powertools](https://github.com/prisant-labs/prisant-powertools)** ![Beta](https://img.shields.io/badge/-Beta-9a6700?style=flat-square) ![Start here](https://img.shields.io/badge/-Start%20here-0969da?style=flat-square) ![release](https://img.shields.io/github/v/release/prisant-labs/prisant-powertools?display_name=tag&style=flat-square&label=release)<br>Fifteen agent skills for session continuity, decision briefs, guides, peer review, specs, audits, release planning, shipping, and org profile pages
+- 🔧 **[prisant-powertools](https://github.com/prisant-labs/prisant-powertools)** ![Beta](https://img.shields.io/badge/-Beta-9a6700?style=flat-square) ![Start here](https://img.shields.io/badge/-Start%20here-0969da?style=flat-square) ![release](https://img.shields.io/github/v/release/prisant-labs/prisant-powertools?display_name=tag&style=flat-square&label=release)<br>Eighteen agent skills for session continuity, decision briefs, guides, peer review, specs, documentation, audits, release planning, shipping, and org profile pages
 
 - 📚 **[nonfiction-studio](https://github.com/prisant-labs/nonfiction-studio)** ![Beta](https://img.shields.io/badge/-Beta-9a6700?style=flat-square) ![release](https://img.shields.io/github/v/release/prisant-labs/nonfiction-studio?display_name=tag&style=flat-square&label=release)<br>A Claude Code plugin that takes a non-fiction book from intake interview to fact-checked manuscript
 
@@ -122,6 +122,12 @@ Every project, with install commands, release notes, and a status line for each,
 ### 3D print models
 
 - 🔌 **[3d-cable-box-parametric-openscad](https://github.com/prisant-labs/3d-cable-box-parametric-openscad)** ![Stable](https://img.shields.io/badge/-Stable-1a7f37?style=flat-square) ![Start here](https://img.shields.io/badge/-Start%20here-0969da?style=flat-square) ![release](https://img.shields.io/github/v/release/prisant-labs/3d-cable-box-parametric-openscad?display_name=tag&style=flat-square&label=release)<br>A parametric cable box with bed slicing and snap-fit seams
+
+- 📐 **[3d-printable-models](https://github.com/prisant-labs/3d-printable-models)** ![Pre-release](https://img.shields.io/badge/-Pre--release-bc4c00?style=flat-square) ![last commit](https://img.shields.io/github/last-commit/prisant-labs/3d-printable-models?style=flat-square&label=last%20commit)<br>Parametric ground stakes and a pool skimmer basket that you size in OpenSCAD's Customizer
+
+### Tabletop games
+
+- 🧭 **[ttrpg-five-foot-step](https://github.com/prisant-labs/ttrpg-five-foot-step)** ![Beta](https://img.shields.io/badge/-Beta-9a6700?style=flat-square) ![Start here](https://img.shields.io/badge/-Start%20here-0969da?style=flat-square) ![New](https://img.shields.io/badge/-New-8250df?style=flat-square) ![release](https://img.shields.io/github/v/release/prisant-labs/ttrpg-five-foot-step?display_name=tag&style=flat-square&label=release)<br>A battle map editor for game masters that lets you walk the map at eye level
 
 Every project, with install commands, release notes, and a status line for each, is on the [Prisant Labs page](https://github.com/prisant-labs).
 
