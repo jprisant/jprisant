@@ -89,7 +89,7 @@ Every project, with install commands, release notes, and a status line for each,
 
 ### Agent tooling
 
-- 🔧 **[prisant-powertools](https://github.com/prisant-labs/prisant-powertools)** ![Beta](https://img.shields.io/badge/-Beta-9a6700?style=flat-square) ![Start here](https://img.shields.io/badge/-Start%20here-0969da?style=flat-square) ![release](https://img.shields.io/github/v/release/prisant-labs/prisant-powertools?display_name=tag&style=flat-square&label=release)<br>Fifteen agent skills for session continuity, decision briefs, guides, peer review, specs, audits, release planning, shipping, and org profile pages
+- 🔧 **[prisant-powertools](https://github.com/prisant-labs/prisant-powertools)** ![Beta](https://img.shields.io/badge/-Beta-9a6700?style=flat-square) ![Start here](https://img.shields.io/badge/-Start%20here-0969da?style=flat-square) ![release](https://img.shields.io/github/v/release/prisant-labs/prisant-powertools?display_name=tag&style=flat-square&label=release)<br>Eighteen agent skills for session continuity, decision briefs, guides, peer review, specs, documentation, audits, release planning, shipping, and org profile pages
 
 - 📚 **[nonfiction-studio](https://github.com/prisant-labs/nonfiction-studio)** ![Beta](https://img.shields.io/badge/-Beta-9a6700?style=flat-square) ![release](https://img.shields.io/github/v/release/prisant-labs/nonfiction-studio?display_name=tag&style=flat-square&label=release)<br>A Claude Code plugin that takes a non-fiction book from intake interview to fact-checked manuscript
 
