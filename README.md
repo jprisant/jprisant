@@ -2,7 +2,7 @@
 Profile README. Published 2026-10-26, refreshed 2026-11-07 and 2026-12-05.
 
 What updates itself: the org stars and plugin counts, every release and last-commit badge, the studio and demo
-up-checks, the contributions card, and the merged-PR and issue counts under "Upstream contributions".
+up-checks, and the contributions card.
 What a weekly cloud routine proposes: the word badges (Stable, Beta, Pre-release, New), the descriptions, and which
 projects appear. It opens a "Profile refresh" pull request for review and never merges it.
 What only the maintainer decides: Start here, Experimental, and which projects stay off the list.
@@ -124,18 +124,6 @@ Every project, with install commands, release notes, and a status line for each,
 - 🔌 **[3d-cable-box-parametric-openscad](https://github.com/prisant-labs/3d-cable-box-parametric-openscad)** ![Stable](https://img.shields.io/badge/-Stable-1a7f37?style=flat-square) ![Start here](https://img.shields.io/badge/-Start%20here-0969da?style=flat-square) ![release](https://img.shields.io/github/v/release/prisant-labs/3d-cable-box-parametric-openscad?display_name=tag&style=flat-square&label=release)<br>A parametric cable box with bed slicing and snap-fit seams
 
 Every project, with install commands, release notes, and a status line for each, is on the [Prisant Labs page](https://github.com/prisant-labs).
-
----
-
-## Upstream contributions
-
-*Fixes and features for tools I use every day, sent to the people who maintain them.*
-
-- 🗂️ **[claude-code-history-viewer](https://github.com/jhlee0409/claude-code-history-viewer)** ![stars](https://img.shields.io/github/stars/jhlee0409/claude-code-history-viewer?style=flat-square&label=stars) [![merged PRs](https://img.shields.io/github/issues-search/jhlee0409/claude-code-history-viewer?query=is%3Apr%20author%3Ajprisant%20is%3Amerged&label=my%20merged%20PRs&color=1a7f37&style=flat-square)](https://github.com/jhlee0409/claude-code-history-viewer/pulls?q=is%3Apr+author%3Ajprisant+is%3Amerged)<br>A desktop app for browsing AI coding assistant history. I built its Recent Edits panel, its session minimap, its turn outline, and keyboard jumps between prompts. I also fixed a test that overwrote a developer's real `~/.claude/settings.json`.
-
-- ✍️ **[markdown-for-humans](https://github.com/concretios/markdown-for-humans)** [![merged PRs](https://img.shields.io/github/issues-search/concretios/markdown-for-humans?query=is%3Apr%20author%3Ajprisant%20is%3Amerged&label=my%20merged%20PRs&color=1a7f37&style=flat-square)](https://github.com/concretios/markdown-for-humans/pulls?q=is%3Apr+author%3Ajprisant+is%3Amerged)<br>A WYSIWYG Markdown editor for VS Code. I added the editor theme override, with a setting and a toolbar toggle.
-
-- 📁 **[QuickPane](https://github.com/lso2/QuickPane)** [![issues reported](https://img.shields.io/github/issues-search/lso2/QuickPane?query=author%3Ajprisant&label=issues%20reported&color=0969da&style=flat-square)](https://github.com/lso2/QuickPane/issues?q=author%3Ajprisant)<br>A folder pane inside Windows File Explorer. I reported bugs and gaps upstream, and I keep [a fork](https://github.com/prisant-labs/windows-explorer-powerpane) that fixes them and adds unit tests and CI.
 
 ---
 
