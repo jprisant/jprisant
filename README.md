@@ -4,7 +4,7 @@ Profile README. Published 2026-10-26, refreshed 2026-11-07, 2026-12-05 and 2026-
 What updates itself: the org stars and plugin counts, every release and last-commit badge, the studio and demo
 up-checks, and the contributions card.
 What a weekly cloud routine proposes: the word badges (Stable, Beta, Pre-release, New), the descriptions, and which
-projects appear. It opens a "Profile refresh" pull request for review and never merges it.
+projects appear. It opens a "Profile refresh" pull request and merges it once its checks pass.
 What only the maintainer decides: Start here, Experimental, and which projects stay off the list.
 The contributions card comes from a free community service that can rate-limit or go down; shields.io is the
 dependable layer. The github-readme-stats card was removed on 2026-11-07, when its public deployment was paused.
