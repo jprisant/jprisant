@@ -1,5 +1,5 @@
 <!--
-Profile README. Published 2026-10-26, refreshed 2026-11-07, 2026-12-05 and 2026-12-19.
+Profile README. Published 2026-10-26, refreshed 2026-12-05, 2026-12-19 and 2026-12-25.
 
 What updates itself: the org stars and plugin counts, every release and last-commit badge, the studio and demo
 up-checks, and the contributions card.
@@ -97,6 +97,8 @@ Every project, with install commands, release notes, and a status line for each,
 
 - 🧩 **[agent-plugins](https://github.com/prisant-labs/agent-plugins)** ![Stable](https://img.shields.io/badge/-Stable-1a7f37?style=flat-square)<br>The plugin marketplace to install from
 
+- 📊 **[agent-resource-monitor](https://github.com/prisant-labs/agent-resource-monitor)** ![Beta](https://img.shields.io/badge/-Beta-9a6700?style=flat-square) ![New](https://img.shields.io/badge/-New-8250df?style=flat-square) ![release](https://img.shields.io/github/v/release/prisant-labs/agent-resource-monitor?display_name=tag&style=flat-square&label=release)<br>See which AI coding agent session, helper process, or leftover is filling your Windows PC, and stop just that one
+
 ### Knowledge and writing tools
 
 - 🔖 **[obsidian-tag-visibility](https://github.com/prisant-labs/obsidian-tag-visibility)** ![Stable](https://img.shields.io/badge/-Stable-1a7f37?style=flat-square) ![Start here](https://img.shields.io/badge/-Start%20here-0969da?style=flat-square) ![release](https://img.shields.io/github/v/release/prisant-labs/obsidian-tag-visibility?display_name=tag&style=flat-square&label=release)<br>Hide and flag noisy tags across a vault without editing notes
@@ -128,6 +130,8 @@ Every project, with install commands, release notes, and a status line for each,
 ### Tabletop games
 
 - 🧭 **[ttrpg-five-foot-step](https://github.com/prisant-labs/ttrpg-five-foot-step)** ![Beta](https://img.shields.io/badge/-Beta-9a6700?style=flat-square) ![Start here](https://img.shields.io/badge/-Start%20here-0969da?style=flat-square) ![New](https://img.shields.io/badge/-New-8250df?style=flat-square) ![release](https://img.shields.io/github/v/release/prisant-labs/ttrpg-five-foot-step?display_name=tag&style=flat-square&label=release)<br>A battle map editor for game masters that lets you walk the map at eye level
+
+- 🏰 **[ttrpg-living-maps](https://github.com/prisant-labs/ttrpg-living-maps)** ![Pre-release](https://img.shields.io/badge/-Pre--release-bc4c00?style=flat-square) ![New](https://img.shields.io/badge/-New-8250df?style=flat-square) ![last commit](https://img.shields.io/github/last-commit/prisant-labs/ttrpg-living-maps?style=flat-square&label=last%20commit)<br>Turn a written brief or a drawing into an illustrated 2D map and a 3D scene you can explore from one editable place, so moving a piece once moves it in both views
 
 Every project, with install commands, release notes, and a status line for each, is on the [Prisant Labs page](https://github.com/prisant-labs).
 
